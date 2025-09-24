@@ -1,0 +1,41 @@
+h1{
+  text-align:center;
+  color:green;
+}
+
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  text-align: center;
+  border:solid 2px;
+}
+.table-class tr:hover {
+  background-color: green;
+}
+
+
+.submit-button{
+  background-color:teal;
+  color:white;
+  padding:12px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+
+.submit-button:hover{
+  background-color:green;
+}
+
+
+
+.submit-button:active{
+  opacity:0.6 
+}
+
+
+p{
+  text-align:center;
+}
+
